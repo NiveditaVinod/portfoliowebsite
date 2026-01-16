@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nivedita | Portfolio</title>
+
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar" aria-label="Main Navigation">
+        <!-- Logo -->
+        <div class="logo">
+          <a href="#home">MyPortfolio</a>
+        </div>
+
+        <!-- Navigation Links -->
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <!-- Mobile menu button (later) -->
+        <button
+          class="menu-toggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home">
+        <h1>Hi, I'm Nivedita Vinod</h1>
+        <p>Full Stack Developer</p>
+        <a href="#projects" class="btn">View My Work</a>
+      </section>
+
+      <section id="about">
+        <h2>About Me</h2>
+        <p>
+          I am a Full-Stack Developer with hands-on experience in designing,
+          developing, and deploying scalable web applications using React.js,
+          Node.js, Express.js, and MongoDB. I have a strong foundation in Data
+          Structures, RESTful APIs, authentication, and database management. I
+          am passionate about building user-centric, efficient solutions and
+          actively seeking Software Development / Full-Stack Internship
+          opportunities where I can apply my skills and continue learning in a
+          real-world environment.
+        </p>
+      </section>
+
+      <section id="skills">
+        <h2>Skills</h2>
+        <p>
+          Programming Languages: C, Java, Python, JavaScript<br />
+          Frontend: HTML5,CSS3, JavaScript, React.js, Tailwind CSS <br />
+          Backend: Node.js, Express.js <br />
+          Databases: MongoDB, MySQL, PostgreSQL Tools <br />
+          Platforms: Git, GitHub,Postman, Prisma <br />
+        </p>
+      </section>
+
+      <section id="projects">
+        <h2>Projects</h2>
+
+        <div class="project-grid">
+          <div class="project-card">
+            <h3>Portfolio Website</h3>
+            <p>
+              Responsive personal portfolio using HTML, CSS, and JavaScript.
+            </p>
+          </div>
+
+          <div class="project-card">
+            <h3>OpHub-One-Stop College Opportunity Portal</h3>
+            <p>
+              Developed a full-stack web platform aggregating internships,
+              hackathons, coding contests, and college events.
+            </p>
+          </div>
+
+          <div class="project-card">
+            <h3>User Authentication & Dashboard System</h3>
+            <p>Designed role-based dashboards for users and administrators.</p>
+          </div>
+        </div>
+      </section>
+      <section id="contact">
+        <h2>Contact Me</h2>
+
+        <form action="#" method="post" aria-label="Contact form">
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Enter your name"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Enter your email"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="5"
+              placeholder="Write your message here..."
+              required
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn">Send Message</button>
+        </form>
+      </section>
+    </main>
+    <footer role="contentinfo">
+      <p>&copy; 2026 Nivedita. All rights reserved.</p>
+    </footer>
+    <script src="js/navigation.js"></script>
+  </body>
+</html>
